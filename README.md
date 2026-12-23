@@ -12,7 +12,7 @@
 
 ## 网站截图
 
-以下截图展示书库、阅读和答题界面。逐字拼音可在[《静夜思》线上页面](https://shici-xiao-shuyuan.adroithill2.chatgpt.site/#poem/moon)体验。
+以下截图来自当前上线的「诗文馆」。
 
 ### 首页
 
@@ -24,13 +24,17 @@
 
 ### 诗词详情
 
-![《观沧海》的原文、诗意解读、挖空背诵入口和插画](docs/screenshots/poem.webp)
+![《观沧海》的带声调拼音、原文和诗意解读](docs/screenshots/poem.webp)
+
+### 古文详情
+
+![《岳阳楼记》的带声调拼音、古文原文和逐段译文](docs/screenshots/prose.webp)
 
 ### 随堂测验
 
-![《静夜思》随堂测验显示绿色对勾和回答正确提示](docs/screenshots/quiz.webp)
+![《观沧海》随堂测验显示绿色对勾和回答正确提示](docs/screenshots/quiz.webp)
 
-![《静夜思》随堂测验显示红色叉号、正确答案和解析](docs/screenshots/quiz-incorrect.webp)
+![《观沧海》随堂测验显示红色叉号、正确答案和解析](docs/screenshots/quiz-incorrect.webp)
 
 ## 篇目编排
 
