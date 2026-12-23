@@ -16,25 +16,25 @@
 
 ### 首页
 
-![首页的学段入口、《静夜思》插画和看图读诗选区](docs/screenshots/home.webp)
+![首页的学段入口、《静夜思》插画和看图读诗选区](docs/screenshots/shiwenguan-home.webp)
 
 ### 古诗书库
 
-![初中书库的年级、册次与搜索筛选，以及带国风插画的篇目卡片](docs/screenshots/library.webp)
+![初中书库的年级、册次与搜索筛选，以及带国风插画的篇目卡片](docs/screenshots/shiwenguan-library.webp)
 
 ### 诗词详情
 
-![《观沧海》的带声调拼音、原文和诗意解读](docs/screenshots/poem.webp)
+![《观沧海》的带声调拼音、原文和诗意解读](docs/screenshots/shiwenguan-poem.webp)
 
 ### 古文详情
 
-![《岳阳楼记》的带声调拼音、古文原文和逐段译文](docs/screenshots/prose.webp)
+![《岳阳楼记》的带声调拼音、古文原文和逐段译文](docs/screenshots/shiwenguan-prose.webp)
 
 ### 随堂测验
 
-![《观沧海》随堂测验显示绿色对勾和回答正确提示](docs/screenshots/quiz.webp)
+![《观沧海》随堂测验显示绿色对勾和回答正确提示](docs/screenshots/shiwenguan-quiz.webp)
 
-![《观沧海》随堂测验显示红色叉号、正确答案和解析](docs/screenshots/quiz-incorrect.webp)
+![《观沧海》随堂测验显示红色叉号、正确答案和解析](docs/screenshots/shiwenguan-quiz-incorrect.webp)
 
 ## 篇目编排
 
