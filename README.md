@@ -1,10 +1,10 @@
-# 诗词小书院
+# 诗文馆
 
 一个面向中小学生的古诗词与古文学习网站，共收录 177 篇。小学 114 篇、初中精选 34 篇、高中精选 29 篇。小学和初中按年级及上下册编排，高中按诗、词、曲、古文分类。现有 156 幅国风插画，覆盖 157 个篇目页面。
 
-古文选篇包括《桃花源记》《出师表》《岳阳楼记》《醉翁亭记》和《滕王阁序》。每篇提供逐段译文、词语注释和五道随堂测验。
+古文选篇包括《桃花源记》《出师表》《岳阳楼记》《醉翁亭记》和《滕王阁序》。每篇提供逐段译文、词语注释和五道随堂测验。站内原文默认显示带声调的逐字拼音，页眉开关可全站关闭拼音，浏览器会记住设置。
 
-**[打开诗词小书院](https://shici-xiao-shuyuan.adroithill2.chatgpt.site)** · **[浏览古诗书库](https://shici-xiao-shuyuan.adroithill2.chatgpt.site/#library)**
+**[打开诗文馆](https://shici-xiao-shuyuan.adroithill2.chatgpt.site)** · **[浏览古诗书库](https://shici-xiao-shuyuan.adroithill2.chatgpt.site/#library)**
 
 ## 网站截图
 

@@ -43,6 +43,26 @@ function restore() {
   catch { return {read:[], attempts:[]}; }
 }
 const progress = restore();
+const pinyinPreferenceKey = 'shici-pinyin';
+const pinyinToggle = document.querySelector('#pinyin-toggle');
+try {
+  pinyinToggle.checked = localStorage.getItem(pinyinPreferenceKey) !== 'off';
+} catch {
+  pinyinToggle.checked = true;
+}
+function applyPinyinPreference() {
+  document.documentElement.classList.toggle('hide-pinyin', !pinyinToggle.checked);
+}
+applyPinyinPreference();
+pinyinToggle.addEventListener('change', () => {
+  applyPinyinPreference();
+  try {
+    localStorage.setItem(pinyinPreferenceKey, pinyinToggle.checked ? 'on' : 'off');
+  } catch {
+    // The toggle still applies for the current visit if storage is unavailable.
+  }
+});
+
 function save() {
   try { localStorage.setItem(storageKey, JSON.stringify(progress)); }
   catch { document.querySelector('#storage-note')?.remove(); main.insertAdjacentHTML('afterbegin','<p id="storage-note" role="status">浏览器无法保存记录，本次学习记录将在关闭页面后清除。</p>'); }
@@ -266,16 +286,28 @@ function library(stage) {
   for (const field of ['#grade','#term','#search']) document.querySelector(field).addEventListener('input',update);
   update();
 }
+function annotatePinyin(text, readings) {
+  if (!readings) return text;
+  const syllables = readings.split(' ');
+  let index = 0;
+  return text.replace(/\p{Script=Han}/gu, char=>{
+    const syllable = syllables[index++];
+    return syllable && syllable!=='-'
+      ? '<ruby>'+char+'<rt lang="zh-Latn-pinyin" aria-hidden="true">'+syllable+'</rt></ruby>'
+      : char;
+  });
+}
 function verseText(p, hide=false) {
+  const readings = versePinyin[p.id];
   if (p.practice) {
     return p.lines.map((paragraph,i)=>'<p>'+
-      (hide && i%2===1 ? '<span aria-label="待背诵的段落">〔第 '+(i+1)+' 段〕</span>' : paragraph)+
+      (hide && i%2===1 ? '<span aria-label="待背诵的段落">〔第 '+(i+1)+' 段〕</span>' : annotatePinyin(paragraph,readings?.[i]))+
       '</p>').join('');
   }
   return p.lines.map((line,i)=>{
     const content = hide && i%2===1
       ? '<span aria-label="待背诵的诗句">'+'□'.repeat([...line.replace(/\p{P}/gu,'')].length)+'</span>'
-      : line;
+      : annotatePinyin(line,readings?.[i]);
     return content+verseMark(p,i);
   }).join('<br>');
 }
@@ -291,7 +323,7 @@ function poem(p) {
     : '<p>'+p.summary+'</p>';
   const text = p.source
     ? '<p>请对照教材或打开阅读来源诵读。</p><a class="button secondary" href="'+p.source+'">打开阅读来源</a>'
-    : (prefaces[p.id] ? '<details class="preface"><summary>小序</summary><p>'+prefaces[p.id]+'</p></details>' : '')+
+    : (prefaces[p.id] ? '<details class="preface"><summary>小序</summary><p>'+annotatePinyin(prefaces[p.id],prefacePinyin[p.id])+'</p></details>' : '')+
       '<div class="verse'+(p.practice?' prose':'')+'" id="verse">'+verseText(p)+'</div><button id="recite" class="secondary" aria-pressed="false">开启挖空背诵</button>';
   main.innerHTML = '<div class="breadcrumb"><a href="#library/'+stageOf(p.grade)+'">返回'+stages[stageOf(p.grade)]+'书库</a></div>'+
     heading(p.title,p.by+' · '+volumeName(p.grade,p.term))+

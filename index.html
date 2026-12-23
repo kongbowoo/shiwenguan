@@ -5,23 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f5ee">
 <meta name="description" content="中小学古诗词学习与自测，支持诗词和古文译读、背诵练习和错题回顾。">
-<title>诗词小书院 · 中小学古诗词学习与考核</title>
+<title>诗文馆 · 中小学诗词与古文学习</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="stylesheet" href="style.css?v=prose">
+<link rel="stylesheet" href="style.css?v=pinyin">
 <script src="curriculum.js" defer></script>
 <script src="secondary.js" defer></script>
 <script src="punctuation.js?v=review" defer></script>
 <script src="prose.js" defer></script>
-<script src="app.js?v=prose" defer></script>
+<script src="pinyin.js" defer></script>
+<script src="app.js?v=pinyin" defer></script>
 </head>
 <body>
-<header><div class="wrap bar"><a class="brand" href="#home"><span class="seal" aria-hidden="true">诗</span>诗词小书院</a><nav aria-label="主导航"><a href="#home">首页</a><a href="#library">古诗书库</a><a href="#quiz">闯关测验</a><a href="#progress">学习记录</a></nav></div></header>
+<header><div class="wrap bar"><a class="brand" href="#home"><span class="seal" aria-hidden="true">诗</span>诗文馆</a><label class="pinyin-toggle"><input id="pinyin-toggle" type="checkbox" checked> 显示拼音</label><nav aria-label="主导航"><a href="#home">首页</a><a href="#library">古诗书库</a><a href="#quiz">闯关测验</a><a href="#progress">学习记录</a></nav></div></header>
 <main class="wrap" id="main"></main>
-<footer class="wrap">诗词小书院 · 中小学古诗词学习与考核</footer>
+<footer class="wrap">诗文馆 · 中小学诗词与古文学习</footer>
 <template id="home">
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-content">
-    <p class="eyebrow">中小学古诗词学习与考核</p>
+    <p class="eyebrow">中小学诗词与古文学习</p>
     <h1 id="home-title">读一首好诗，<br>看见一幅画。</h1>
     <p class="hero-description">按学段找诗，读懂诗意，再练习背诵和自测。</p>
     <div class="actions"><a class="button" href="#library">开始学诗</a><a class="button secondary" href="#quiz">进入测验</a></div>
